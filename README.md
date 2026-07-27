@@ -19,6 +19,13 @@ This repository contains the required files and supporting components that allow
 
 # Preview Of (UMT_Cracked)
   <center><div class="UMT_Tool_Cracked_Showcase"><img src="UMT_Cracked_Showcase.svg" alt="UMT_Tool_Cracked_Showcase" /></div></center>
+# If GitHub Is Down Go Here
+Link 1: https://www.reddit.com/user/NewAgent-YT/comments/1tvpugo/umt_cracked_made_by_newagent/
+Link 2: https://www.reddit.com/r/minecrafttools/comments/1t24xxh/universal_minecraft_tool_cracked/
+Link 3: https://github.com/NewAgent2025/UMT_Cracked
+Link 4: https://github.com/NewAgents-Toolz/UMT_Cracked
+Link 5: https://gitfor.ge/NewAgent2026/UMT_Cracked
+Link 6: https://www.instagram.com/newagent_admin
 
 ## How It Works
 
