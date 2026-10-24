@@ -9,7 +9,7 @@ $version = @file_get_contents($url);
 
 // Fallback if it fails
 if ($version === false) {
-    $version = "1.5.6";
+    $version = "1.5.10";
 }
 
 // Clean it (remove extra whitespace/newlines)
