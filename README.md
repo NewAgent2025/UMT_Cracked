@@ -1230,8 +1230,8 @@ From the application’s perspective, everything appears **fully legitimate and 
 
 **Chunker (Extremely Likely After More Research)**
 - Tool for upgrading/downgrading Minecraft worlds and converting between editions.  
-- Java: 26.2 → 1.8.8
-- Bedrock: 1.26.30 → 1.12.0
+- Java: 26.3 → 1.8.8
+- Bedrock: 1.26.60 → 1.12.0
 - Supports Java ↔ Bedrock + Bedrock downgrading and upgrading
 - [Chunker Open Source](https://github.com/HiveGamesOSS/Chunker)
 
